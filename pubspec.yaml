@@ -1,0 +1,128 @@
+name: afrodating_flutter
+description: A Flutter frontend for AfroDating, a culturally rich dating app connecting African singles.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  carousel_slider: ^5.0.0
+  flutter:
+    sdk: flutter
+  # UI & Animations
+  flutter_animate: ^4.5.2
+  font_awesome_flutter: ^10.7.0
+  google_fonts: ^6.2.0
+  flutter_spinkit: ^5.2.1
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.0.5
+  flutter_riverpod: ^2.5.1
+
+  # Networking
+  http: ^1.2.3
+  http_parser: ^4.0.3
+
+  # Image & Media
+  image_picker: ^1.2.0
+  image_picker_web: ^4.0.0
+
+  # Location
+  geolocator: ^14.0.1
+  permission_handler: ^12.0.1
+
+  # Storage & Utils
+  shared_preferences: ^2.3.0
+  package_info_plus: ^9.0.0
+  intl: ^0.20.2
+
+  # JSON
+  json_annotation: ^4.9.0
+
+  # Add missing dependencies
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Testing
+  mockito: ^5.4.4
+
+  # Code Generation
+  build_runner: ^2.10.0
+  json_serializable: ^6.11.1
+
+  # Linting
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/african_pattern.png
+    
+    # Main ad images
+    - assets/images/ad1.jpeg
+    - assets/images/ad2.jpeg
+    - assets/images/ad3.jpeg
+    - assets/images/ad4.jpeg
+    - assets/images/ad5.jpeg
+    - assets/images/ad6.jpeg
+    - assets/images/ad7.jpeg
+    - assets/images/ad8.jpeg
+    - assets/images/ad9.jpeg
+    - assets/images/ad10.jpeg
+    - assets/images/ad11.jpeg
+    - assets/images/ad12.jpeg
+    - assets/images/ad13.jpeg
+    - assets/images/ad14.jpeg
+    - assets/images/ad15.jpeg
+    - assets/images/ad16.jpeg
+    - assets/images/ad17.jpeg
+    - assets/images/ad18.jpeg
+    - assets/images/ad19.jpeg
+    - assets/images/ad20.jpeg
+
+    # Additional ad images
+    - assets/images/ad23.jpg
+    - assets/images/ad23.jpeg
+    - assets/images/ad24.jpg
+    - assets/images/ad25.jpg
+    - assets/images/ad26.jpg
+    - assets/images/ad27.jpg
+    - assets/images/ad28.jpg
+    - assets/images/ad29.jpg
+    - assets/images/ad30.jpg
+    - assets/assets/images/default_avatar.png
+    # Essential placeholder images
+    - assets/images/default_avatar.png
+    - assets/images/placeholder_image.png
+
+  fonts:
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
+        - asset: assets/fonts/PlayfairDisplay-Bold.ttf
+          weight: 700
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/DancingScript-Regular.ttf
+        - asset: assets/fonts/DancingScript-Bold.ttf
+          weight: 700
+    - family: GreatVibes
+      fonts:
+        - asset: assets/fonts/GreatVibes-Regular.ttf
+    # Add Noto fonts to fix the missing characters warning
+    - family: Noto
+      fonts:
+        - asset: assets/fonts/NotoSans-Regular.ttf
+        - asset: assets/fonts/NotoSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/NotoSans-Italic.ttf
+          style: italic
